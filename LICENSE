@@ -16,5 +16,3 @@
     git remote add origin https://github.com/vishal2002series1/exoskeleton-safety-research.git
     git push -u origin main
     ```
-
-**You are done.** Good luck with the arXiv submission!
