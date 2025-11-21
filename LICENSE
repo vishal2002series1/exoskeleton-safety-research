@@ -1,0 +1,20 @@
+### **Final Step: Push to GitHub**
+1.  Create the `README.md` file.
+2.  Run these commands in your terminal:
+    ```bash
+    # Create a .gitignore to keep it clean
+    echo ".venv/" > .gitignore
+    echo "__pycache__/" >> .gitignore
+    echo "*.csv" >> .gitignore  # Ignores the output csvs, keeps the input data folder if tracked explicitly
+    echo ".DS_Store" >> .gitignore
+
+    # Initialize and Push
+    git init
+    git add README.md requirements.txt data/ src/ LICENSE
+    git commit -m "Initial release for arXiv submission"
+    git branch -M main
+    git remote add origin https://github.com/vishal2002series1/exoskeleton-safety-research.git
+    git push -u origin main
+    ```
+
+**You are done.** Good luck with the arXiv submission!
